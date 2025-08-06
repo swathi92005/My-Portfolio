@@ -1,0 +1,44 @@
+.certifications-section {
+  background-color: #f4f4f9;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.certifications-section h2 {
+  font-size: 32px;
+  color: #4b0082;
+  margin-bottom: 40px;
+}
+
+.certs-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.cert-card {
+  background-color: #ffffff;
+  padding: 20px 25px;
+  border-radius: 12px;
+  width: 260px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  border-left: 4px solid #4b0082;
+}
+
+.cert-card:hover {
+  transform: translateY(-5px);
+  background-color: #f0e8ff;
+}
+
+.cert-card h3 {
+  font-size: 18px;
+  color: #4b0082;
+  margin-bottom: 10px;
+}
+
+.cert-card p {
+  font-size: 15px;
+  color: #444;
+}

@@ -1,0 +1,80 @@
+.projects-section {
+  background-color: #f4f4f9;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.projects-section h2 {
+  font-size: 32px;
+  color: #4b0082;
+  margin-bottom: 40px;
+}
+
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.project-card {
+  background: #ffffff;
+  border-left: 4px solid transparent;
+  border-radius: 16px;
+  padding: 25px;
+  width: 300px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-left: 4px solid #4b0082; /* Indigo left border */
+  background: #f0e8ff; /* Light violet background */
+  box-shadow: 0 12px 25px rgba(139, 0, 255, 0.15); /* Glowing shadow */
+}
+
+.project-card h3 {
+  color: #4b0082;
+  font-size: 22px;
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+.project-card:hover h3 {
+  color: #8a2be2; /* Violet on hover */
+}
+
+.project-card {
+  background: #ffffff;
+  border-left: 4px solid transparent;
+  border-radius: 16px;
+  padding: 25px;
+  width: 300px;
+  min-height: 200px; /* Ensures consistent height */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.tech-badge {
+  background-color: #e5dbff;
+  color: #4b0082;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+

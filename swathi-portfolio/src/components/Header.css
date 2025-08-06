@@ -1,0 +1,41 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: #f4f4f9;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  z-index: 999;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  color: #4b0082; /* Indigo */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #222831; /* Dark gray text */
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #8a2be2; /* Violet on hover */
+}
+
+/* ✅ Newly added: Active link styling */
+.nav-links li a.active {
+  color: #8a2be2;
+  font-weight: 600;
+  border-bottom: 2px solid #8a2be2;
+}

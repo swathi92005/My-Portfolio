@@ -1,0 +1,45 @@
+.skills-section {
+  background-color: #ffffff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.skills-section h2 {
+  font-size: 32px;
+  color: #4b0082; /* Violet heading */
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px 30px; /* Row and column spacing */
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.skill-badge {
+  background-color: #e5dbff;
+  color: #4b0082;
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.skill-badge:hover {
+  background-color: #8a2be2;
+  color: #fff;
+}
+
+.skill-icon {
+  width: 24px;
+  height: 24px;
+}
+
